@@ -1,0 +1,6 @@
+# Imports used by the notebooks: cv2, numpy (os is stdlib)
+# opencv-python (not -headless): notebooks 04-07 use cv2.imshow / mouse callbacks.
+# OpenCV >= 4.4 is needed for cv2.SIFT_create (notebook 05).
+opencv-python>=4.4
+numpy
+jupyter
